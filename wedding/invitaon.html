@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Wedding Invitation | Aarav & Ananya</title>
+
+<!-- Google Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#fffaf5;
+    color:#3c2b27;
+    overflow-x:hidden;
+}
+
+/* ===============================
+   MUSIC BUTTON
+================================ */
+
+.music-btn{
+    position:fixed;
+    top:18px;
+    right:18px;
+    width:48px;
+    height:48px;
+    border:none;
+    border-radius:50%;
+    background:#8b5e3c;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    z-index:9999;
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+/* ===============================
+   HERO
+================================ */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:30px 20px;
+    position:relative;
+    background:
+        linear-gradient(rgba(40,20,15,.35),rgba(40,20,15,.45)),
+        url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=85")
+        center/cover no-repeat;
+}
+
+.hero-content{
+    color:white;
+    max-width:850px;
+    animation:fadeUp 1.5s ease;
+}
+
+.small-title{
+    letter-spacing:5px;
+    font-size:14px;
+    text-transform:uppercase;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(60px,10vw,120px);
+    font-weight:600;
+    line-height:.9;
+}
+
+.amp{
+    font-size:.55em;
+    font-style:italic;
+}
+
+.hero p{
+    margin-top:25px;
+    font-size:16px;
+    letter-spacing:2px;
+}
+
+.scroll-down{
+    position:absolute;
+    bottom:30px;
+    color:white;
+    font-size:13px;
+    letter-spacing:2px;
+    animation:bounce 2s infinite;
+}
+
+/* ===============================
+   COMMON
+================================ */
+
+section{
+    padding:90px 20px;
+}
+
+.container{
+    width:min(1100px,100%);
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title span{
+    color:#a56b43;
+    font-size:14px;
+    letter-spacing:4px;
+    text-transform:uppercase;
+}
+
+.section-title h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:55px;
+    margin-top:8px;
+}
+
+/* ===============================
+   INVITATION
+================================ */
+
+.invitation{
+    text-align:center;
+    background:#fffaf5;
+}
+
+.invitation-card{
+    max-width:800px;
+    margin:auto;
+    padding:60px 30px;
+    border:1px solid #dbc6b5;
+    position:relative;
+}
+
+.invitation-card:before,
+.invitation-card:after{
+    content:"❦";
+    position:absolute;
+    color:#a56b43;
+    font-size:35px;
+}
+
+.invitation-card:before{
+    top:15px;
+    left:20px;
+}
+
+.invitation-card:after{
+    bottom:15px;
+    right:20px;
+}
+
+.invitation-card p{
+    font-family:'Cormorant Garamond',serif;
+    font-size:25px;
+    line-height:1.7;
+}
+
+.invitation-card h2{
+    font-family:'Cormorant Garamond',serif;
+    color:#8b5e3c;
+    font-size:50px;
+    margin:20px 0;
+}
+
+/* ===============================
+   COUPLE
+================================ */
+
+.couple{
+    background:#f3e9df;
+}
+
+.couple-grid{
+    display:grid;
+    grid-template-columns:1fr 100px 1fr;
+    align-items:center;
+    gap:20px;
+}
+
+.person{
+    text-align:center;
+}
+
+.person img{
+    width:230px;
+    height:300px;
+    object-fit:cover;
+    border-radius:120px 120px 15px 15px;
+    box-shadow:0 15px 35px rgba(70,40,20,.2);
+}
+
+.person h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:38px;
+    margin-top:20px;
+}
+
+.person p{
+    color:#8b5e3c;
+    letter-spacing:2px;
+    font-size:13px;
+}
+
+.heart{
+    font-size:45px;
+    text-align:center;
+    color:#a56b43;
+}
+
+/* ===============================
+   EVENTS
+================================ */
+
+.events{
+    background:#fffaf5;
+}
+
+.event-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.event-card{
+    background:white;
+    border:1px solid #eadbd0;
+    padding:40px 25px;
+    text-align:center;
+    transition:.4s;
+}
+
+.event-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(80,40,20,.12);
+}
+
+.event-icon{
+    font-size:40px;
+}
+
+.event-card h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:32px;
+    margin:15px 0;
+}
+
+.event-card p{
+    line-height:1.8;
+    color:#6d5a52;
+}
+
+/* ===============================
+   COUNTDOWN
+================================ */
+
+.countdown-section{
+    background:
+        linear-gradient(rgba(60,30,20,.75),rgba(60,30,20,.75)),
+        url("https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1600&q=80")
+        center/cover fixed;
+    color:white;
+    text-align:center;
+}
+
+.countdown-section h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:55px;
+}
+
+.countdown{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin-top:40px;
+    flex-wrap:wrap;
+}
+
+.time-box{
+    width:120px;
+    padding:20px;
+    border:1px solid rgba(255,255,255,.5);
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(5px);
+}
+
+.time-box strong{
+    display:block;
+    font-size:40px;
+    font-weight:500;
+}
+
+.time-box span{
+    font-size:12px;
+    letter-spacing:2px;
+}
+
+/* ===============================
+   VENUE
+================================ */
+
+.venue{
+    text-align:center;
+}
+
+.venue-box{
+    max-width:700px;
+    margin:auto;
+    padding:45px 25px;
+    background:#f3e9df;
+}
+
+.venue-box h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:40px;
+}
+
+.venue-box p{
+    margin:15px 0 25px;
+    line-height:1.8;
+}
+
+.map-btn,
+.rsvp-btn{
+    display:inline-block;
+    padding:13px 30px;
+    background:#8b5e3c;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.map-btn:hover,
+.rsvp-btn:hover{
+    background:#68432b;
+    transform:translateY(-2px);
+}
+
+/* ===============================
+   GALLERY
+================================ */
+
+.gallery{
+    background:#f3e9df;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.03);
+}
+
+/* ===============================
+   RSVP
+================================ */
+
+.rsvp{
+    text-align:center;
+}
+
+.rsvp p{
+    max-width:600px;
+    margin:0 auto 30px;
+    line-height:1.8;
+    color:#6d5a52;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+
+footer{
+    padding:70px 20px;
+    background:#3d2922;
+    color:white;
+    text-align:center;
+}
+
+footer h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:55px;
+}
+
+footer p{
+    margin-top:10px;
+    opacity:.8;
+}
+
+/* ===============================
+   CONFETTI
+================================ */
+
+.confetti{
+    position:fixed;
+    width:10px;
+    height:10px;
+    top:-20px;
+    z-index:10000;
+    pointer-events:none;
+    animation:fall linear forwards;
+}
+
+@keyframes fall{
+    0%{
+        transform:translateY(0) rotate(0);
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(110vh) rotate(720deg);
+        opacity:0;
+    }
+}
+
+/* ===============================
+   ANIMATIONS
+================================ */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes bounce{
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(10px);
+    }
+}
+
+/* ===============================
+   MOBILE
+================================ */
+
+@media(max-width:768px){
+
+    section{
+        padding:65px 15px;
+    }
+
+    .hero{
+        min-height:100svh;
+    }
+
+    .hero h1{
+        font-size:65px;
+    }
+
+    .hero p{
+        font-size:13px;
+    }
+
+    .section-title h2{
+        font-size:43px;
+    }
+
+    .invitation-card{
+        padding:45px 20px;
+    }
+
+    .invitation-card p{
+        font-size:21px;
+    }
+
+    .invitation-card h2{
+        font-size:40px;
+    }
+
+    .couple-grid{
+        grid-template-columns:1fr;
+    }
+
+    .heart{
+        order:2;
+    }
+
+    .person img{
+        width:200px;
+        height:260px;
+    }
+
+    .event-grid{
+        grid-template-columns:1fr;
+    }
+
+    .gallery-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .gallery-grid img{
+        height:220px;
+    }
+
+    .countdown{
+        gap:10px;
+    }
+
+    .time-box{
+        width:75px;
+        padding:15px 5px;
+    }
+
+    .time-box strong{
+        font-size:28px;
+    }
+
+    .time-box span{
+        font-size:9px;
+    }
+
+    .countdown-section h2{
+        font-size:42px;
+    }
+
+    footer h2{
+        font-size:43px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MUSIC -->
+<button class="music-btn" onclick="toggleMusic()" id="musicBtn">🎵</button>
+
+<audio id="weddingMusic" loop>
+    <!-- Replace with your own music -->
+    <source src="wedding-music.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- ===============================
+     HERO
+================================ -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="small-title">
+            Together With Their Families
+        </div>
+
+        <h1>
+            Aarav
+            <span class="amp">&</span>
+            Ananya
+        </h1>
+
+        <p>
+            INVITE YOU TO CELEBRATE THEIR WEDDING
+        </p>
+
+        <p>
+            15 DECEMBER 2026 • 7:00 PM
+        </p>
+
+    </div>
+
+    <div class="scroll-down">
+        ↓ SCROLL TO EXPLORE ↓
+    </div>
+
+</section>
+
+
+<!-- ===============================
+     INVITATION
+================================ -->
+
+<section class="invitation">
+
+<div class="container">
+
+    <div class="section-title">
+        <span>With Love</span>
+        <h2>You're Invited</h2>
+    </div>
+
+    <div class="invitation-card">
+
+        <p>
+            Two hearts, two souls, and one beautiful journey
+            are about to become one.
+        </p>
+
+        <h2>
+            Aarav & Ananya
+        </h2>
+
+        <p>
+            request the pleasure of your company
+            as they begin their forever together.
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- ===============================
+     COUPLE
+================================ -->
+
+<section class="couple">
+
+<div class="container">
+
+    <div class="section-title">
+        <span>The Couple</span>
+        <h2>Meet The Bride & Groom</h2>
+    </div>
+
+    <div class="couple-grid">
+
+        <div class="person">
+
+            <img
+            src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80"
+            alt="Groom">
+
+            <h3>Aarav Sharma</h3>
+
+            <p>THE GROOM</p>
+
+        </div>
+
+
+        <div class="heart">
+            ♥
+        </div>
+
+
+        <div class="person">
+
+            <img
+            src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80"
+            alt="Bride">
+
+            <h3>Ananya Singh</h3>
+
+            <p>THE BRIDE</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- ===============================
+     EVENTS
+================================ -->
+
+<section class="events">
+
+<div class="container">
+
+    <div class="section-title">
+
+        <span>Wedding Celebrations</span>
+
+        <h2>Our Special Events</h2>
+
+    </div>
+
+
+    <div class="event-grid">
+
+
+        <div class="event-card">
+
+            <div class="event-icon">
+                🌸
+            </div>
+
+            <h3>Mehndi</h3>
+
+            <p>
+                13 December 2026
+                <br>
+                5:00 PM
+                <br><br>
+                Our Home
+            </p>
+
+        </div>
+
+
+        <div class="event-card">
+
+            <div class="event-icon">
+                🥁
+            </div>
+
+            <h3>Sangeet</h3>
+
+            <p>
+                14 December 2026
+                <br>
+                7:00 PM
+                <br><br>
+                Royal Garden
+            </p>
+
+        </div>
+
+
+        <div class="event-card">
+
+            <div class="event-icon">
+                💍
+            </div>
+
+            <h3>Wedding</h3>
+
+            <p>
+                15 December 2026
+                <br>
+                7:00 PM
+                <br><br>
+                Royal Palace
+            </p>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- ===============================
+     COUNTDOWN
+================================ -->
+
+<section class="countdown-section">
+
+<div class="container">
+
+    <h2>
+        Counting Down To Forever
+    </h2>
+
+    <div class="countdown">
+
+        <div class="time-box">
+            <strong id="days">00</strong>
+            <span>DAYS</span>
+        </div>
+
+        <div class="time-box">
+            <strong id="hours">00</strong>
+            <span>HOURS</span>
+        </div>
+
+        <div class="time-box">
+            <strong id="minutes">00</strong>
+            <span>MINUTES</span>
+        </div>
+
+        <div class="time-box">
+            <strong id="seconds">00</strong>
+            <span>SECONDS</span>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- ===============================
+     VENUE
+================================ -->
+
+<section class="venue">
+
+<div class="container">
+
+    <div class="section-title">
+
+        <span>Where</span>
+
+        <h2>Wedding Venue</h2>
+
+    </div>
+
+
+    <div class="venue-box">
+
+        <h3>Royal Palace</h3>
+
+        <p>
+            Mathura Road,
+            <br>
+            Agra, Uttar Pradesh
+            <br>
+            India
+        </p>
+
+        <a
+        href="https://maps.google.com/?q=Agra+Uttar+Pradesh"
+        target="_blank"
+        class="map-btn">
+            📍 Open Google Maps
+        </a>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- ===============================
+     GALLERY
+================================ -->
+
+<section class="gallery">
+
+<div class="container">
+
+    <div class="section-title">
+
+        <span>Memories</span>
+
+        <h2>Our Moments</h2>
+
+    </div>
+
+
+    <div class="gallery-grid">
+
+        <img
+        src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80"
+        alt="Wedding">
+
+        <img
+        src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80"
+        alt="Wedding">
+
+        <img
+        src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80"
+        alt="Wedding">
+
+        <img
+        src="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?auto=format&fit=crop&w=900&q=80"
+        alt="Wedding">
+
+        <img
+        src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=80"
+        alt="Wedding">
+
+        <img
+        src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=900&q=80"
+        alt="Wedding">
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- ===============================
+     RSVP
+================================ -->
+
+<section class="rsvp">
+
+<div class="container">
+
+    <div class="section-title">
+
+        <span>Be Our Guest</span>
+
+        <h2>Will You Join Us?</h2>
+
+    </div>
+
+    <p>
+        Your presence will make our celebration even more
+        beautiful. Please let us know if you can join us
+        on our special day.
+    </p>
+
+    <a
+    href="https://wa.me/919999999999?text=Congratulations%20Aarav%20%26%20Ananya!%20I%20will%20be%20joining%20your%20wedding."
+    target="_blank"
+    class="rsvp-btn">
+
+        💌 RSVP on WhatsApp
+
+    </a>
+
+</div>
+
+</section>
+
+
+<!-- ===============================
+     FOOTER
+================================ -->
+
+<footer>
+
+    <h2>
+        Aarav & Ananya
+    </h2>
+
+    <p>
+        Two hearts. One journey. Forever together. ❤️
+    </p>
+
+    <p>
+        15 • 12 • 2026
+    </p>
+
+</footer>
+
+
+<script>
+
+/* =================================
+   COUNTDOWN
+================================= */
+
+const weddingDate =
+new Date("December 15, 2026 19:00:00").getTime();
+
+
+function updateCountdown(){
+
+    const now = new Date().getTime();
+
+    const distance = weddingDate - now;
+
+    if(distance <= 0){
+
+        document.getElementById("days").innerText = "00";
+        document.getElementById("hours").innerText = "00";
+        document.getElementById("minutes").innerText = "00";
+        document.getElementById("seconds").innerText = "00";
+
+        return;
+    }
+
+    const days =
+    Math.floor(distance / (1000 * 60 * 60 * 24));
+
+    const hours =
+    Math.floor(
+        (distance % (1000 * 60 * 60 * 24))
+        / (1000 * 60 * 60)
+    );
+
+    const minutes =
+    Math.floor(
+        (distance % (1000 * 60 * 60))
+        / (1000 * 60)
+    );
+
+    const seconds =
+    Math.floor(
+        (distance % (1000 * 60))
+        / 1000
+    );
+
+
+    document.getElementById("days").innerText =
+        String(days).padStart(2,"0");
+
+    document.getElementById("hours").innerText =
+        String(hours).padStart(2,"0");
+
+    document.getElementById("minutes").innerText =
+        String(minutes).padStart(2,"0");
+
+    document.getElementById("seconds").innerText =
+        String(seconds).padStart(2,"0");
+
+}
+
+setInterval(updateCountdown,1000);
+
+updateCountdown();
+
+
+/* =================================
+   MUSIC
+================================= */
+
+const music =
+document.getElementById("weddingMusic");
+
+const musicBtn =
+document.getElementById("musicBtn");
+
+
+function toggleMusic(){
+
+    if(music.paused){
+
+        music.play();
+
+        musicBtn.innerHTML = "🔊";
+
+    }else{
+
+        music.pause();
+
+        musicBtn.innerHTML = "🎵";
+
+    }
+
+}
+
+
+/* =================================
+   CONFETTI
+================================= */
+
+function createConfetti(){
+
+    const confetti =
+    document.createElement("div");
+
+    confetti.classList.add("confetti");
+
+    const shapes = [
+        "🎉",
+        "✨",
+        "💐",
+        "❤️",
+        "🌸",
+        "💍"
+    ];
+
+    confetti.innerHTML =
+        shapes[Math.floor(Math.random()*shapes.length)];
+
+    confetti.style.left =
+        Math.random()*100 + "vw";
+
+    confetti.style.fontSize =
+        (10 + Math.random()*20) + "px";
+
+    confetti.style.animationDuration =
+        (3 + Math.random()*4) + "s";
+
+    document.body.appendChild(confetti);
+
+
+    setTimeout(() => {
+
+        confetti.remove();
+
+    },7000);
+
+}
+
+
+/* Initial celebration */
+
+setTimeout(() => {
+
+    for(let i=0;i<40;i++){
+
+        setTimeout(
+            createConfetti,
+            i*80
+        );
+
+    }
+
+},1000);
+
+
+/* Continuous subtle confetti */
+
+setInterval(() => {
+
+    createConfetti();
+
+},500);
+
+
+/* =================================
+   CONFETTI ON RSVP
+================================= */
+
+document
+.querySelector(".rsvp-btn")
+.addEventListener("click",()=>{
+
+    for(let i=0;i<80;i++){
+
+        setTimeout(
+            createConfetti,
+            i*30
+        );
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>

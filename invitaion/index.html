@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rishi & Sneha - Secret Memories & Celebration</title>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- Canvas Confetti CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0f0c1b;
+      color: #e2e2e2;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    /* Floating Song Button */
+    .music-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: linear-gradient(45deg, #ff0055, #7a00ff);
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 30px;
+      cursor: pointer;
+      z-index: 1000;
+      box-shadow: 0 0 15px rgba(255, 0, 85, 0.5);
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .music-btn:hover {
+      transform: scale(1.05);
+    }
+
+    /* Hero Glow Section */
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle, rgba(122,0,255,0.2) 0%, rgba(15,12,27,1) 80%);
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-family: 'Caveat', cursive;
+      font-size: 5.5rem;
+      background: linear-gradient(45deg, #ff2a75, #ffb3c1, #9d4edd);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 30px rgba(255, 42, 117, 0.3);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      letter-spacing: 2px;
+      color: #b8b8b8;
+    }
+
+    /* Sections */
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+
+    h2 {
+      font-family: 'Caveat', cursive;
+      font-size: 3.5rem;
+      color: #ff2a75;
+      margin-bottom: 30px;
+    }
+
+    /* Live Days Counter Card */
+    .counter-box {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 42, 117, 0.3);
+      padding: 30px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 20px rgba(255, 42, 117, 0.1);
+    }
+
+    .counter-grid {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .counter-item {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 15px 25px;
+      border-radius: 12px;
+      min-width: 100px;
+    }
+
+    .counter-item span {
+      font-size: 2.2rem;
+      font-weight: bold;
+      color: #ff2a75;
+      display: block;
+    }
+
+    /* Secret Flip Cards */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .flip-card {
+      background-color: transparent;
+      height: 200px;
+      perspective: 1000px;
+      cursor: pointer;
+    }
+
+    .flip-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      transition: transform 0.8s;
+      transform-style: preserve-3d;
+    }
+
+    .flip-card:hover .flip-card-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flip-card-front, .flip-card-back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      border-radius: 15px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .flip-card-front {
+      background: linear-gradient(135deg, #1f1a3a, #0f0c1b);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .flip-card-back {
+      background: linear-gradient(135deg, #ff2a75, #7a00ff);
+      color: white;
+      transform: rotateY(180deg);
+    }
+
+    /* Polaroid Photo Gallery */
+    .polaroid-grid {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .polaroid {
+      background: white;
+      padding: 12px 12px 25px 12px;
+      border-radius: 4px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+      transition: 0.4s;
+      width: 220px;
+      color: #222;
+    }
+
+    .polaroid img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .polaroid p {
+      font-family: 'Caveat', cursive;
+      font-size: 1.6rem;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .polaroid:nth-child(1) { transform: rotate(-5deg); }
+    .polaroid:nth-child(2) { transform: rotate(3deg); }
+    .polaroid:nth-child(3) { transform: rotate(-3deg); }
+
+    .polaroid:hover {
+      transform: scale(1.1) rotate(0deg) !important;
+      z-index: 10;
+    }
+
+    /* Buttons */
+    .celebrate-btn {
+      background: linear-gradient(45deg, #25D366, #128C7E);
+      color: white;
+      border: none;
+      padding: 15px 35px;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 0 15px rgba(37, 211, 102, 0.4);
+      transition: 0.3s;
+      margin-top: 20px;
+    }
+
+    .celebrate-btn:hover {
+      transform: translateY(-3px);
+    }
+
+    /* Form Styles */
+    .wish-form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .wish-form input, .wish-form textarea {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 14px;
+      border-radius: 10px;
+      color: white;
+      outline: none;
+    }
+
+    .wish-form button {
+      background: linear-gradient(45deg, #ff2a75, #7a00ff);
+      color: white;
+      border: none;
+      padding: 14px;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <audio id="bgMusic" loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+  </audio>
+
+  <button id="musicBtn" class="music-btn">🎵 Play Music</button>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <p>SPECIAL CELEBRATION PAGE</p>
+    <h1>Rishi & Sneha</h1>
+    <p>Celebrating Our Special Moments & Journey ❤️</p>
+  </header>
+
+  <!-- Live Together Counter -->
+  <section class="container">
+    <h2>Time Spent Together</h2>
+    <div class="counter-box">
+      <p style="color: #bbb;">Since Feb 14, 2023</p>
+      <div class="counter-grid">
+        <div class="counter-item"><span id="c-days">00</span>Days</div>
+        <div class="counter-item"><span id="c-hours">00</span>Hours</div>
+        <div class="counter-item"><span id="c-mins">00</span>Mins</div>
+        <div class="counter-item"><span id="c-secs">00</span>Secs</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Secret Notes (Flip Cards) -->
+  <section class="container">
+    <h2>Secret Love Notes (Hover/Tap)</h2>
+    <div class="cards-grid">
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <h3>💌 Secret Note #1</h3>
+            <p style="font-size:0.8rem; color:#888; margin-top:10px;">Flip to read</p>
+          </div>
+          <div class="flip-card-back">
+            <p>"Tumhare saath bitaya har ek moment hamesha special lagta hai."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <h3>☕ First Meet Memory</h3>
+            <p style="font-size:0.8rem; color:#888; margin-top:10px;">Flip to read</p>
+          </div>
+          <div class="flip-card-back">
+            <p>"Wo pehli coffee date aur ghanton tak hone wali baatein..."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <h3>🌟 Best Travel Moment</h3>
+            <p style="font-size:0.8rem; color:#888; margin-top:10px;">Flip to read</p>
+          </div>
+          <div class="flip-card-back">
+            <p>"Pahadon ke beech sunset dekhna hamara best decision tha!"</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Polaroid Style Memory Gallery -->
+  <section class="container">
+    <h2>Polaroid Memories</h2>
+    <div class="polaroid-grid">
+      <div class="polaroid">
+        <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486" alt="Memory">
+        <p>First Date</p>
+      </div>
+      <div class="polaroid">
+        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2" alt="Memory">
+        <p>Road Trip '24</p>
+      </div>
+      <div class="polaroid">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac" alt="Memory">
+        <p>Celebration</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Invite & Confetti Blast -->
+  <section class="container" style="background: rgba(255,255,255,0.02); border-radius:20px; padding:40px;">
+    <h2>Party & Location</h2>
+    <p>🗓️ <strong>Date:</strong> November 24, 2026</p>
+    <p style="margin: 10px 0;">📍 <strong>Venue:</strong> Cafe Romantic & Lounge, Agra</p>
+    
+    <button class="celebrate-btn" id="inviteBtn">🎉 Share Invitation & Blast Confetti</button>
+  </section>
+
+  <!-- Wish Box -->
+  <section class="container">
+    <h2>Leave Your Wishes</h2>
+    <form class="wish-form" id="wishForm">
+      <input type="text" placeholder="Your Name" required>
+      <textarea rows="4" placeholder="Send your sweet wishes..." required></textarea>
+      <button type="submit">Submit Wish ❤️</button>
+    </form>
+  </section>
+
+  <script>
+    // 1. Live Together Counter Logic (From Feb 14, 2023)
+    const startDate = new Date("Feb 14, 2023 00:00:00").getTime();
+
+    setInterval(() => {
+      const now = new Date().getTime();
+      const diff = now - startDate;
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const secs = Math.floor((diff % (1000 * 60)) / 1000);
+
+      document.getElementById("c-days").innerText = days;
+      document.getElementById("c-hours").innerText = hours < 10 ? '0' + hours : hours;
+      document.getElementById("c-mins").innerText = mins < 10 ? '0' + mins : mins;
+      document.getElementById("c-secs").innerText = secs < 10 ? '0' + secs : secs;
+    }, 1000);
+
+    // 2. Confetti Blast Function
+    function triggerConfetti() {
+      confetti({
+        particleCount: 100,
+        spread: 70,
+        origin: { y: 0.6 }
+      });
+    }
+
+    // 3. Share & Confetti Trigger
+    document.getElementById("inviteBtn").addEventListener("click", () => {
+      triggerConfetti();
+      setTimeout(() => {
+        const text = encodeURIComponent("Hey! Check out our celebration page: " + window.location.href);
+        window.open(`https://api.whatsapp.com/send?text=${text}`, '_blank');
+      }, 800);
+    });
+
+    // 4. Wish Form Submit
+    document.getElementById("wishForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      triggerConfetti();
+      alert("Thank you so much for the wishes! ❤️");
+      e.target.reset();
+    });
+
+    // 5. Music Toggle
+    const music = document.getElementById("bgMusic");
+    const musicBtn = document.getElementById("musicBtn");
+
+    musicBtn.addEventListener("click", () => {
+      if (music.paused) {
+        music.play();
+        musicBtn.innerText = "⏸️ Pause Music";
+      } else {
+        music.pause();
+        musicBtn.innerText = "🎵 Play Music";
+      }
+    });
+  </script>
+</body>
+</html>
