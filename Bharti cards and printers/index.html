@@ -1,0 +1,4438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#721936">
+
+<title>Bharti Cards & Printers | Wedding Invitations</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --maroon:#721936;
+    --maroon2:#9d3154;
+    --gold:#c99b52;
+    --gold2:#efd59b;
+    --cream:#fff9f4;
+    --white:#fff;
+    --dark:#211316;
+    --text:#38262b;
+    --muted:#817477;
+    --border:#ead9d2;
+    --shadow:0 18px 55px rgba(55,20,30,.12);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Poppins,sans-serif;
+    background:var(--cream);
+    color:var(--text);
+}
+
+button,
+input,
+select,
+textarea{
+    font:inherit;
+}
+
+button{
+    cursor:pointer;
+}
+
+img{
+    max-width:100%;
+}
+
+a{
+    color:inherit;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    position:sticky;
+    top:0;
+    z-index:5000;
+    background:rgba(255,255,255,.95);
+    backdrop-filter:blur(15px);
+    border-bottom:1px solid rgba(114,25,54,.08);
+}
+
+.nav-inner{
+    width:min(1250px,92%);
+    height:76px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    text-decoration:none;
+    color:var(--maroon);
+    font:40px/1 "Great Vibes",cursive;
+}
+
+.logo small{
+    display:block;
+    text-align:center;
+    font:600 7px Poppins,sans-serif;
+    letter-spacing:3px;
+    margin-top:5px;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    font-size:12px;
+    color:#533d42;
+}
+
+.nav-links a:hover{
+    color:var(--maroon);
+}
+
+.nav-tools{
+    display:flex;
+    gap:8px;
+}
+
+.icon-btn{
+    width:40px;
+    height:40px;
+    border:1px solid var(--border);
+    background:#fff;
+    border-radius:50%;
+    color:var(--maroon);
+}
+
+.menu-btn{
+    display:none;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:680px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:#fff;
+
+    background:
+    linear-gradient(rgba(60,11,30,.52),rgba(55,10,27,.82)),
+    url("https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=2200&q=90")
+    center/cover;
+}
+
+.hero-content{
+    width:min(950px,92%);
+    animation:fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.eyebrow{
+    color:var(--gold2);
+    letter-spacing:5px;
+    font-size:10px;
+    font-weight:500;
+}
+
+.hero h1{
+    font:400 clamp(65px,10vw,125px)/.9 "Great Vibes",cursive;
+    margin:22px 0;
+}
+
+.hero p{
+    max-width:650px;
+    margin:auto;
+    color:#f8e9eb;
+    line-height:1.9;
+    font-size:13px;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.btn{
+    border:0;
+    border-radius:50px;
+    padding:14px 25px;
+    text-decoration:none;
+    font-size:11px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.btn-light{
+    background:#fff;
+    color:var(--maroon);
+}
+
+.btn-gold{
+    background:var(--gold);
+    color:#fff;
+}
+
+.btn-outline{
+    color:#fff;
+    border:1px solid rgba(255,255,255,.7);
+    background:rgba(255,255,255,.08);
+}
+
+/* ================= COMMON ================= */
+
+section{
+    padding:85px 20px;
+}
+
+.container{
+    width:min(1200px,100%);
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:42px;
+}
+
+.section-title span{
+    color:var(--maroon2);
+    letter-spacing:4px;
+    font-size:9px;
+}
+
+.section-title h2{
+    font:700 40px "Playfair Display",serif;
+    margin-top:8px;
+}
+
+.section-title p{
+    max-width:600px;
+    margin:10px auto 0;
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.8;
+}
+
+/* ================= STATS ================= */
+
+.stats{
+    margin-top:-45px;
+    position:relative;
+    z-index:10;
+}
+
+.stats-grid{
+    width:min(1000px,92%);
+    margin:auto;
+    background:#fff;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    overflow:hidden;
+}
+
+.stat{
+    padding:25px 15px;
+    text-align:center;
+    border-right:1px solid var(--border);
+}
+
+.stat:last-child{
+    border-right:0;
+}
+
+.stat strong{
+    display:block;
+    color:var(--maroon);
+    font:700 29px "Playfair Display",serif;
+}
+
+.stat span{
+    font-size:9px;
+    color:var(--muted);
+}
+
+/* ================= OFFER ================= */
+
+.offer{
+    background:#fff;
+}
+
+.offer-box{
+    width:min(1050px,100%);
+    margin:auto;
+    border-radius:25px;
+    padding:38px;
+    color:#fff;
+    text-align:center;
+    background:linear-gradient(120deg,#68132f,#a22d51);
+    box-shadow:var(--shadow);
+}
+
+.offer-box h2{
+    font:50px "Great Vibes",cursive;
+}
+
+.offer-box p{
+    color:#f5dfe4;
+    font-size:12px;
+    margin:5px 0 22px;
+}
+
+.timer{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+
+.time{
+    min-width:70px;
+    padding:12px 8px;
+    border-radius:12px;
+    background:rgba(255,255,255,.1);
+    border:1px solid rgba(255,255,255,.15);
+}
+
+.time strong{
+    display:block;
+    font-size:22px;
+}
+
+.time span{
+    font-size:8px;
+    color:#ead3d8;
+}
+
+/* ================= SEARCH ================= */
+
+.search{
+    width:min(800px,100%);
+    margin:0 auto 30px;
+    display:flex;
+    align-items:center;
+    background:#fff;
+    border:1px solid var(--border);
+    border-radius:50px;
+    padding:5px 8px 5px 18px;
+}
+
+.search input{
+    flex:1;
+    border:0;
+    outline:0;
+    background:transparent;
+    padding:10px;
+    font-size:12px;
+}
+
+.search button{
+    border:0;
+    background:var(--maroon);
+    color:#fff;
+    width:38px;
+    height:38px;
+    border-radius:50%;
+}
+
+/* ================= CATEGORIES ================= */
+
+.category-list{
+    display:flex;
+    justify-content:center;
+    gap:8px;
+    flex-wrap:wrap;
+    margin-bottom:30px;
+}
+
+.category{
+    border:1px solid var(--border);
+    background:#fff;
+    color:#60474d;
+    padding:10px 17px;
+    border-radius:50px;
+    font-size:10px;
+}
+
+.category.active,
+.category:hover{
+    background:var(--maroon);
+    color:#fff;
+    border-color:var(--maroon);
+}
+
+/* ================= TEMPLATE GRID ================= */
+
+.template-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+}
+
+.card{
+    background:#fff;
+    border:1px solid rgba(114,25,54,.07);
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 35px rgba(50,20,30,.07);
+    transition:.35s;
+}
+
+.card:hover{
+    transform:translateY(-7px);
+    box-shadow:var(--shadow);
+}
+
+.card-image{
+    height:400px;
+    position:relative;
+    overflow:hidden;
+    background:#241016;
+}
+
+.card-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.card:hover .card-image img{
+    transform:scale(1.06);
+}
+
+.badge{
+    position:absolute;
+    top:14px;
+    left:14px;
+    background:#fff;
+    color:var(--maroon);
+    padding:7px 11px;
+    border-radius:30px;
+    font-size:8px;
+    font-weight:600;
+}
+
+.heart{
+    position:absolute;
+    top:13px;
+    right:13px;
+    width:39px;
+    height:39px;
+    border:0;
+    border-radius:50%;
+    background:#fff;
+    color:#777;
+    font-size:18px;
+}
+
+.heart.active{
+    color:#d52c59;
+}
+
+.card-info{
+    padding:19px;
+}
+
+.card-info h3{
+    font:700 21px "Playfair Display",serif;
+}
+
+.meta{
+    display:flex;
+    justify-content:space-between;
+    color:var(--muted);
+    font-size:9px;
+    margin:8px 0 16px;
+}
+
+.price{
+    color:var(--maroon);
+    font-weight:600;
+}
+
+.card-actions{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:8px;
+}
+
+.small-btn{
+    border:1px solid var(--border);
+    background:#fff;
+    color:var(--maroon);
+    padding:11px;
+    border-radius:9px;
+    font-size:10px;
+}
+
+.small-btn.primary{
+    background:var(--maroon);
+    color:#fff;
+    border-color:var(--maroon);
+}
+
+/* ================= FEATURES ================= */
+
+.features{
+    background:#fff;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.feature{
+    text-align:center;
+    padding:28px 16px;
+    border:1px solid var(--border);
+    border-radius:18px;
+}
+
+.feature-icon{
+    font-size:32px;
+}
+
+.feature h3{
+    font:600 18px "Playfair Display",serif;
+    margin:10px 0 5px;
+}
+
+.feature p{
+    color:var(--muted);
+    font-size:10px;
+    line-height:1.7;
+}
+
+/* ================= MAKER ================= */
+
+.maker{
+    background:
+    radial-gradient(circle at top left,#fff 0,#fff7f2 40%,#f8e9e2 100%);
+}
+
+.maker-layout{
+    display:grid;
+    grid-template-columns:400px 1fr;
+    gap:35px;
+    align-items:start;
+}
+
+.maker-form{
+    background:#fff;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+}
+
+.form-title{
+    font:600 25px "Playfair Display",serif;
+    margin-bottom:18px;
+    color:var(--maroon);
+}
+
+.form-group{
+    margin-bottom:13px;
+}
+
+.form-group label{
+    display:block;
+    font-size:9px;
+    color:#6d5a5f;
+    margin-bottom:5px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+    width:100%;
+    border:1px solid var(--border);
+    border-radius:9px;
+    padding:10px;
+    outline:0;
+    font-size:11px;
+    background:#fff;
+}
+
+.form-group textarea{
+    min-height:75px;
+    resize:vertical;
+}
+
+.upload{
+    border:1px dashed var(--gold);
+    padding:14px;
+    border-radius:10px;
+    text-align:center;
+    font-size:10px;
+    color:var(--maroon);
+    cursor:pointer;
+    display:block;
+}
+
+.upload input{
+    display:none;
+}
+
+.music-row{
+    display:flex;
+    gap:7px;
+}
+
+.music-row button{
+    flex:1;
+    border:1px solid var(--border);
+    background:#fff;
+    border-radius:9px;
+    padding:10px;
+    font-size:10px;
+}
+
+.music-row button.active{
+    background:var(--maroon);
+    color:#fff;
+}
+
+.invitation-preview-wrap{
+    display:flex;
+    justify-content:center;
+    position:sticky;
+    top:100px;
+}
+
+.invitation{
+    width:min(440px,100%);
+    min-height:620px;
+    position:relative;
+    overflow:hidden;
+    padding:55px 30px;
+    text-align:center;
+    color:#fff;
+    border:8px solid #d5a85b;
+    outline:2px solid #f3d899;
+    outline-offset:-16px;
+    box-shadow:var(--shadow);
+
+    background:
+    linear-gradient(rgba(75,13,32,.76),rgba(75,13,32,.84)),
+    url("https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1000&q=90")
+    center/cover;
+}
+
+.invitation:before,
+.invitation:after{
+    content:"✦";
+    position:absolute;
+    color:#f2d28d;
+    font-size:45px;
+}
+
+.invitation:before{
+    top:25px;
+    left:30px;
+}
+
+.invitation:after{
+    bottom:25px;
+    right:30px;
+}
+
+.invitation .mini{
+    font-size:9px;
+    letter-spacing:4px;
+    color:#f4d995;
+}
+
+.invitation h3{
+    font:400 27px "Great Vibes",cursive;
+    margin:14px 0;
+}
+
+.couple{
+    font:400 53px "Great Vibes",cursive;
+    line-height:1;
+    color:#f7d997;
+}
+
+.and{
+    font:20px "Cormorant Garamond",serif;
+    margin:7px 0;
+}
+
+.invitation-photo{
+    width:110px;
+    height:110px;
+    object-fit:cover;
+    border-radius:50%;
+    border:3px solid #e9c97f;
+    margin:14px auto;
+    display:none;
+}
+
+.preview-details{
+    margin-top:20px;
+    display:grid;
+    gap:7px;
+    font-size:10px;
+}
+
+.preview-message{
+    margin-top:22px;
+    font:italic 16px "Cormorant Garamond",serif;
+    color:#f8e7c4;
+}
+
+/* ================= CALCULATOR ================= */
+
+.calculator{
+    background:#fff;
+}
+
+.calc-box{
+    width:min(850px,100%);
+    margin:auto;
+    background:var(--cream);
+    border:1px solid var(--border);
+    border-radius:20px;
+    padding:30px;
+}
+
+.calc-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:16px;
+}
+
+.calc-field label{
+    display:block;
+    font-size:9px;
+    margin-bottom:6px;
+    color:#6f5b60;
+}
+
+.calc-field select{
+    width:100%;
+    padding:12px;
+    border:1px solid var(--border);
+    background:#fff;
+    border-radius:9px;
+    font-size:11px;
+}
+
+.total{
+    margin-top:25px;
+    padding:20px;
+    background:var(--maroon);
+    color:#fff;
+    border-radius:15px;
+    text-align:center;
+}
+
+.total span{
+    display:block;
+    font-size:10px;
+    opacity:.8;
+}
+
+.total strong{
+    font-size:30px;
+}
+
+/* ================= CUSTOM ================= */
+
+.custom{
+    background:#fff;
+}
+
+.custom-box{
+    width:min(850px,100%);
+    margin:auto;
+    padding:30px;
+    border:1px solid var(--border);
+    border-radius:20px;
+}
+
+.custom-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.full{
+    grid-column:1/-1;
+}
+
+.custom label{
+    display:block;
+    font-size:9px;
+    margin-bottom:5px;
+}
+
+.custom input,
+.custom textarea,
+.custom select{
+    width:100%;
+    border:1px solid var(--border);
+    padding:11px;
+    border-radius:9px;
+    outline:0;
+    font-size:11px;
+}
+
+.custom textarea{
+    min-height:100px;
+}
+
+.file-box{
+    border:1px dashed var(--gold);
+    border-radius:10px;
+    padding:18px;
+    text-align:center;
+    font-size:10px;
+}
+
+/* ================= REVIEWS ================= */
+
+.reviews{
+    background:var(--cream);
+}
+
+.review-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.review{
+    background:#fff;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 8px 30px rgba(40,15,20,.06);
+}
+
+.stars{
+    color:#d39c37;
+    letter-spacing:2px;
+}
+
+.review p{
+    color:#6f6063;
+    font-size:11px;
+    line-height:1.8;
+    margin:12px 0;
+}
+
+.review strong{
+    font-size:11px;
+}
+
+/* ================= CONTACT ================= */
+
+.contact{
+    background:#fff;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+}
+
+.contact-card{
+    text-align:center;
+    border:1px solid var(--border);
+    border-radius:18px;
+    padding:28px 15px;
+}
+
+.contact-card .icon{
+    font-size:30px;
+}
+
+.contact-card h3{
+    font:600 19px "Playfair Display",serif;
+    margin:8px 0;
+}
+
+.contact-card p{
+    font-size:10px;
+    color:var(--muted);
+    margin-bottom:7px;
+}
+
+.contact-card a{
+    text-decoration:none;
+    color:var(--maroon);
+    font-size:11px;
+}
+
+/* ================= CTA ================= */
+
+.cta{
+    color:#fff;
+    text-align:center;
+    padding:100px 20px;
+
+    background:
+    linear-gradient(rgba(88,15,38,.9),rgba(88,15,38,.95)),
+    url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=90")
+    center/cover;
+}
+
+.cta h2{
+    font:65px "Great Vibes",cursive;
+}
+
+.cta p{
+    max-width:600px;
+    margin:10px auto 25px;
+    color:#f1dfe2;
+    font-size:12px;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#241619;
+    color:#fff;
+    padding:60px 20px 25px;
+}
+
+.footer-inner{
+    width:min(1100px,100%);
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+}
+
+.footer-logo{
+    font:45px "Great Vibes",cursive;
+    color:#eacb8a;
+}
+
+.footer-desc{
+    color:#b9a5aa;
+    font-size:10px;
+    margin-top:7px;
+}
+
+.footer-links{
+    display:flex;
+    gap:22px;
+    flex-wrap:wrap;
+    align-items:center;
+}
+
+.footer-links a{
+    color:#d5c1c6;
+    text-decoration:none;
+    font-size:10px;
+}
+
+.copyright{
+    text-align:center;
+    border-top:1px solid rgba(255,255,255,.08);
+    margin-top:40px;
+    padding-top:20px;
+    color:#8d777d;
+    font-size:9px;
+}
+
+/* ================= VIDEO MODAL ================= */
+
+.modal{
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:9000;
+    background:rgba(20,7,12,.86);
+    backdrop-filter:blur(9px);
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+
+.modal.show{
+    display:flex;
+}
+
+.modal-box{
+    width:min(950px,100%);
+    max-height:94vh;
+    overflow:auto;
+    background:#fff;
+    border-radius:22px;
+    position:relative;
+}
+
+.close{
+    position:absolute;
+    top:15px;
+    right:15px;
+    z-index:10;
+    width:40px;
+    height:40px;
+    border:0;
+    border-radius:50%;
+    background:#fff;
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+.video-modal{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+}
+
+.modal-video{
+    height:650px;
+    background:#13070b;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.template-video{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    background:#13070b;
+}
+
+.video-modal-content{
+    padding:50px 35px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.video-modal-content > span{
+    font-size:9px;
+    letter-spacing:3px;
+    color:var(--maroon2);
+}
+
+.video-modal-content h2{
+    font:55px "Great Vibes",cursive;
+    color:var(--maroon);
+    margin:8px 0 12px;
+}
+
+.video-modal-content p{
+    color:var(--muted);
+    font-size:11px;
+    line-height:1.8;
+}
+
+.video-info{
+    display:grid;
+    gap:8px;
+    margin:20px 0;
+}
+
+.video-info div{
+    font-size:10px;
+    color:#604b51;
+    padding:10px 12px;
+    background:#fff8f5;
+    border-radius:8px;
+}
+
+/* ================= TOAST ================= */
+
+.toast{
+    position:fixed;
+    bottom:25px;
+    left:50%;
+    transform:translate(-50%,120px);
+    z-index:99999;
+    background:#241619;
+    color:#fff;
+    border-radius:50px;
+    padding:13px 22px;
+    font-size:10px;
+    opacity:0;
+    transition:.35s;
+}
+
+.toast.show{
+    transform:translate(-50%,0);
+    opacity:1;
+}
+
+/* ================= WHATSAPP ================= */
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:56px;
+    height:56px;
+    border-radius:50%;
+    background:#20c76a;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    font-size:25px;
+    z-index:4000;
+    box-shadow:0 8px 25px rgba(0,0,0,.2);
+    animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+
+    0%,100%{
+        box-shadow:0 8px 25px rgba(0,0,0,.2);
+    }
+
+    50%{
+        box-shadow:0 8px 35px rgba(32,199,106,.55);
+    }
+
+}
+
+/* ================= CONFETTI ================= */
+
+.confetti{
+    position:fixed;
+    top:-30px;
+    z-index:99999;
+    pointer-events:none;
+}
+
+/* ================= DARK MODE ================= */
+
+body.dark{
+    --cream:#171012;
+    --text:#f3e6e8;
+    --muted:#b8a6aa;
+    --border:#3d2a30;
+    background:#171012;
+}
+
+body.dark .navbar,
+body.dark .stats-grid,
+body.dark .offer,
+body.dark .card,
+body.dark .features,
+body.dark .maker-form,
+body.dark .calculator,
+body.dark .custom,
+body.dark .custom-box,
+body.dark .review,
+body.dark .contact,
+body.dark .contact-card,
+body.dark .search,
+body.dark .category,
+body.dark .small-btn,
+body.dark .form-group input,
+body.dark .form-group select,
+body.dark .form-group textarea,
+body.dark .calc-field select{
+    background:#24181c;
+    color:#eee;
+}
+
+body.dark .nav-links a{
+    color:#ddd;
+}
+
+body.dark .section-title h2,
+body.dark .feature h3,
+body.dark .review strong{
+    color:#f6e8e9;
+}
+
+body.dark .maker{
+    background:#1b1215;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1000px){
+
+    .template-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .feature-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .maker-layout{
+        grid-template-columns:1fr;
+    }
+
+    .invitation-preview-wrap{
+        position:static;
+    }
+
+}
+
+@media(max-width:700px){
+
+    .nav-inner{
+        height:70px;
+    }
+
+    .logo{
+        font-size:31px;
+    }
+
+    .nav-links{
+        display:none;
+        position:absolute;
+        top:70px;
+        left:0;
+        width:100%;
+        padding:20px;
+        flex-direction:column;
+        background:#fff;
+        box-shadow:0 15px 30px rgba(0,0,0,.1);
+    }
+
+    .nav-links.show{
+        display:flex;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .hero{
+        min-height:610px;
+    }
+
+    .hero h1{
+        font-size:68px;
+    }
+
+    .stats-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .stat{
+        border-bottom:1px solid var(--border);
+    }
+
+    .template-grid{
+        grid-template-columns:1fr;
+        width:min(450px,100%);
+        margin:auto;
+    }
+
+    .card-image{
+        height:450px;
+    }
+
+    .feature-grid,
+    .review-grid,
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .calc-grid,
+    .custom-grid{
+        grid-template-columns:1fr;
+    }
+
+    .full{
+        grid-column:auto;
+    }
+
+    .offer-box{
+        padding:28px 15px;
+    }
+
+    .offer-box h2{
+        font-size:42px;
+    }
+
+    .time{
+        min-width:58px;
+    }
+
+    .time strong{
+        font-size:18px;
+    }
+
+    .cta h2{
+        font-size:53px;
+    }
+
+    .footer-inner{
+        flex-direction:column;
+        text-align:center;
+        align-items:center;
+    }
+
+    .footer-links{
+        justify-content:center;
+    }
+
+    .video-modal{
+        grid-template-columns:1fr;
+    }
+
+    .modal-video{
+        height:430px;
+    }
+
+    .video-modal-content{
+        padding:30px 25px;
+    }
+
+    .video-modal-content h2{
+        font-size:45px;
+    }
+
+}
+
+@media(max-width:400px){
+
+    .hero h1{
+        font-size:58px;
+    }
+
+    .timer{
+        gap:5px;
+    }
+
+    .time{
+        min-width:50px;
+    }
+
+    .invitation{
+        min-height:580px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- =========================================================
+     EDIT BUSINESS DETAILS HERE
+========================================================= -->
+
+<script>
+
+const CONFIG = {
+
+    phone: "919084965375",
+
+    displayPhone: "+91 90849 65375",
+
+    instagram: "https://instagram.com/",
+
+    maps: "https://maps.google.com/",
+
+    address: "Your Shop Address, India"
+
+};
+
+</script>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+<div class="nav-inner">
+
+<a href="#home" class="logo">
+
+Bharti Cards
+
+<small>& PRINTERS</small>
+
+</a>
+
+
+<ul class="nav-links" id="navLinks">
+
+<li>
+<a href="#home">Home</a>
+</li>
+
+<li>
+<a href="#templates">Templates</a>
+</li>
+
+<li>
+<a href="#maker">Invitation Maker</a>
+</li>
+
+<li>
+<a href="#calculator">Pricing</a>
+</li>
+
+<li>
+<a href="#contact">Contact</a>
+</li>
+
+</ul>
+
+
+<div class="nav-tools">
+
+<button class="icon-btn" onclick="toggleDark()">
+☾
+</button>
+
+<button class="icon-btn menu-btn" onclick="toggleMenu()">
+☰
+</button>
+
+</div>
+
+</div>
+
+</nav>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<div class="eyebrow">
+BHARTI CARDS & PRINTERS
+</div>
+
+<h1>
+Your Special Day,<br>
+Beautifully Invited
+</h1>
+
+<p>
+Premium printed wedding cards and beautiful
+digital invitations designed to make your
+special moments unforgettable.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#templates" class="btn btn-light">
+💌 Explore Templates
+</a>
+
+<a id="heroWhatsApp"
+href="#"
+class="btn btn-gold"
+target="_blank">
+💬 WhatsApp Us
+</a>
+
+<button class="btn btn-outline" onclick="confetti()">
+🎉 Celebrate
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= STATS ================= -->
+
+<div class="stats">
+
+<div class="stats-grid">
+
+<div class="stat">
+<strong>500+</strong>
+<span>Happy Customers</span>
+</div>
+
+<div class="stat">
+<strong>100+</strong>
+<span>Premium Designs</span>
+</div>
+
+<div class="stat">
+<strong>5★</strong>
+<span>Customer Rating</span>
+</div>
+
+<div class="stat">
+<strong>24/7</strong>
+<span>WhatsApp Support</span>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- ================= OFFER ================= -->
+
+<section class="offer">
+
+<div class="offer-box">
+
+<div class="eyebrow">
+SPECIAL WEDDING OFFER
+</div>
+
+<h2>
+Wedding Season Sale
+</h2>
+
+<p>
+Get special pricing on selected wedding card designs.
+Offer ends soon!
+</p>
+
+<div class="timer">
+
+<div class="time">
+<strong id="days">00</strong>
+<span>DAYS</span>
+</div>
+
+<div class="time">
+<strong id="hours">00</strong>
+<span>HOURS</span>
+</div>
+
+<div class="time">
+<strong id="minutes">00</strong>
+<span>MINUTES</span>
+</div>
+
+<div class="time">
+<strong id="seconds">00</strong>
+<span>SECONDS</span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= TEMPLATES ================= -->
+
+<section id="templates">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>
+OUR COLLECTION
+</span>
+
+<h2>
+Wedding Invitation Templates
+</h2>
+
+<p>
+Choose your favourite design, watch its video preview
+and order directly through WhatsApp.
+</p>
+
+</div>
+
+
+<div class="search">
+
+<input
+id="searchInput"
+placeholder="Search Royal, Floral, Traditional..."
+oninput="searchCards()">
+
+<button>
+⌕
+</button>
+
+</div>
+
+
+<div class="category-list">
+
+<button
+class="category active"
+onclick="filterCards('all',this)">
+All
+</button>
+
+<button
+class="category"
+onclick="filterCards('royal',this)">
+👑 Royal
+</button>
+
+<button
+class="category"
+onclick="filterCards('floral',this)">
+🌸 Floral
+</button>
+
+<button
+class="category"
+onclick="filterCards('traditional',this)">
+🪔 Traditional
+</button>
+
+<button
+class="category"
+onclick="filterCards('modern',this)">
+✨ Modern
+</button>
+
+<button
+class="category"
+onclick="filterCards('minimal',this)">
+🤍 Minimal
+</button>
+
+<button
+class="category"
+onclick="filterCards('luxury',this)">
+💎 Luxury
+</button>
+
+</div>
+
+
+<div class="template-grid">
+
+
+<!-- TEMPLATE 1 -->
+
+<article
+class="card"
+data-category="royal"
+data-name="royal elegance">
+
+<div class="card-image">
+
+<img
+src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1000&q=85">
+
+<span class="badge">
+POPULAR
+</span>
+
+<button
+class="heart"
+onclick="favorite(this)">
+♡
+</button>
+
+</div>
+
+
+<div class="card-info">
+
+<h3>
+Royal Elegance
+</h3>
+
+<div class="meta">
+
+<span>
+👑 Royal
+</span>
+
+<span class="price">
+₹499
+</span>
+
+</div>
+
+
+<div class="card-actions">
+
+<button
+class="small-btn"
+onclick="openPreview(
+'Royal Elegance',
+'499',
+'videos/royal-elegance.mp4'
+)">
+▶ Video Preview
+</button>
+
+<button
+class="small-btn primary"
+onclick="order('Royal Elegance','499')">
+Order Now
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- TEMPLATE 2 -->
+
+<article
+class="card"
+data-category="floral"
+data-name="floral romance">
+
+<div class="card-image">
+
+<img
+src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1000&q=85">
+
+<span class="badge">
+NEW
+</span>
+
+<button
+class="heart"
+onclick="favorite(this)">
+♡
+</button>
+
+</div>
+
+<div class="card-info">
+
+<h3>
+Floral Romance
+</h3>
+
+<div class="meta">
+
+<span>
+🌸 Floral
+</span>
+
+<span class="price">
+₹399
+</span>
+
+</div>
+
+<div class="card-actions">
+
+<button
+class="small-btn"
+onclick="openPreview(
+'Floral Romance',
+'399',
+'videos/floral-romance.mp4'
+)">
+▶ Video Preview
+</button>
+
+<button
+class="small-btn primary"
+onclick="order('Floral Romance','399')">
+Order Now
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- TEMPLATE 3 -->
+
+<article
+class="card"
+data-category="traditional"
+data-name="indian tradition">
+
+<div class="card-image">
+
+<img
+src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=1000&q=85">
+
+<button
+class="heart"
+onclick="favorite(this)">
+♡
+</button>
+
+</div>
+
+<div class="card-info">
+
+<h3>
+Indian Tradition
+</h3>
+
+<div class="meta">
+
+<span>
+🪔 Traditional
+</span>
+
+<span class="price">
+₹449
+</span>
+
+</div>
+
+<div class="card-actions">
+
+<button
+class="small-btn"
+onclick="openPreview(
+'Indian Tradition',
+'449',
+'videos/indian-tradition.mp4'
+)">
+▶ Video Preview
+</button>
+
+<button
+class="small-btn primary"
+onclick="order('Indian Tradition','449')">
+Order Now
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- TEMPLATE 4 -->
+
+<article
+class="card"
+data-category="modern"
+data-name="modern love">
+
+<div class="card-image">
+
+<img
+src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85">
+
+<span class="badge">
+TRENDING
+</span>
+
+<button
+class="heart"
+onclick="favorite(this)">
+♡
+</button>
+
+</div>
+
+<div class="card-info">
+
+<h3>
+Modern Love
+</h3>
+
+<div class="meta">
+
+<span>
+✨ Modern
+</span>
+
+<span class="price">
+₹349
+</span>
+
+</div>
+
+<div class="card-actions">
+
+<button
+class="small-btn"
+onclick="openPreview(
+'Modern Love',
+'349',
+'videos/modern-love.mp4'
+)">
+▶ Video Preview
+</button>
+
+<button
+class="small-btn primary"
+onclick="order('Modern Love','349')">
+Order Now
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- TEMPLATE 5 -->
+
+<article
+class="card"
+data-category="minimal"
+data-name="pure minimal">
+
+<div class="card-image">
+
+<img
+src="https://images.unsplash.com/photo-1544078751-58fee2d8a03b?auto=format&fit=crop&w=1000&q=85">
+
+<button
+class="heart"
+onclick="favorite(this)">
+♡
+</button>
+
+</div>
+
+<div class="card-info">
+
+<h3>
+Pure Minimal
+</h3>
+
+<div class="meta">
+
+<span>
+🤍 Minimal
+</span>
+
+<span class="price">
+₹299
+</span>
+
+</div>
+
+<div class="card-actions">
+
+<button
+class="small-btn"
+onclick="openPreview(
+'Pure Minimal',
+'299',
+'videos/pure-minimal.mp4'
+)">
+▶ Video Preview
+</button>
+
+<button
+class="small-btn primary"
+onclick="order('Pure Minimal','299')">
+Order Now
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- TEMPLATE 6 -->
+
+<article
+class="card"
+data-category="luxury"
+data-name="golden luxury">
+
+<div class="card-image">
+
+<img
+src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1000&q=85">
+
+<span class="badge">
+PREMIUM
+</span>
+
+<button
+class="heart"
+onclick="favorite(this)">
+♡
+</button>
+
+</div>
+
+<div class="card-info">
+
+<h3>
+Golden Luxury
+</h3>
+
+<div class="meta">
+
+<span>
+💎 Luxury
+</span>
+
+<span class="price">
+₹699
+</span>
+
+</div>
+
+<div class="card-actions">
+
+<button
+class="small-btn"
+onclick="openPreview(
+'Golden Luxury',
+'699',
+'videos/golden-luxury.mp4'
+)">
+▶ Video Preview
+</button>
+
+<button
+class="small-btn primary"
+onclick="order('Golden Luxury','699')">
+Order Now
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- TEMPLATE 7 -->
+
+<article
+class="card"
+data-category="floral"
+data-name="garden love">
+
+<div class="card-image">
+
+<img
+src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=85">
+
+<button
+class="heart"
+onclick="favorite(this)">
+♡
+</button>
+
+</div>
+
+<div class="card-info">
+
+<h3>
+Garden Love
+</h3>
+
+<div class="meta">
+
+<span>
+🌸 Floral
+</span>
+
+<span class="price">
+₹449
+</span>
+
+</div>
+
+<div class="card-actions">
+
+<button
+class="small-btn"
+onclick="openPreview(
+'Garden Love',
+'449',
+'videos/garden-love.mp4'
+)">
+▶ Video Preview
+</button>
+
+<button
+class="small-btn primary"
+onclick="order('Garden Love','449')">
+Order Now
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- TEMPLATE 8 -->
+
+<article
+class="card"
+data-category="royal"
+data-name="royal palace">
+
+<div class="card-image">
+
+<img
+src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1000&q=85">
+
+<button
+class="heart"
+onclick="favorite(this)">
+♡
+</button>
+
+</div>
+
+<div class="card-info">
+
+<h3>
+Royal Palace
+</h3>
+
+<div class="meta">
+
+<span>
+👑 Royal
+</span>
+
+<span class="price">
+₹599
+</span>
+
+</div>
+
+<div class="card-actions">
+
+<button
+class="small-btn"
+onclick="openPreview(
+'Royal Palace',
+'599',
+'videos/royal-palace.mp4'
+)">
+▶ Video Preview
+</button>
+
+<button
+class="small-btn primary"
+onclick="order('Royal Palace','599')">
+Order Now
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+<!-- TEMPLATE 9 -->
+
+<article
+class="card"
+data-category="modern"
+data-name="forever modern">
+
+<div class="card-image">
+
+<img
+src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=1000&q=85">
+
+<button
+class="heart"
+onclick="favorite(this)">
+♡
+</button>
+
+</div>
+
+<div class="card-info">
+
+<h3>
+Forever Modern
+</h3>
+
+<div class="meta">
+
+<span>
+✨ Modern
+</span>
+
+<span class="price">
+₹399
+</span>
+
+</div>
+
+<div class="card-actions">
+
+<button
+class="small-btn"
+onclick="openPreview(
+'Forever Modern',
+'399',
+'videos/forever-modern.mp4'
+)">
+▶ Video Preview
+</button>
+
+<button
+class="small-btn primary"
+onclick="order('Forever Modern','399')">
+Order Now
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= FEATURES ================= -->
+
+<section class="features">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>
+WHY BHARTI CARDS
+</span>
+
+<h2>
+Everything For Your Special Day
+</h2>
+
+</div>
+
+<div class="feature-grid">
+
+<div class="feature">
+
+<div class="feature-icon">
+💌
+</div>
+
+<h3>
+Digital Invitations
+</h3>
+
+<p>
+Beautiful mobile-friendly invitations
+that can be shared instantly.
+</p>
+
+</div>
+
+
+<div class="feature">
+
+<div class="feature-icon">
+🖨️
+</div>
+
+<h3>
+Premium Printing
+</h3>
+
+<p>
+High-quality wedding cards with
+premium finishing options.
+</p>
+
+</div>
+
+
+<div class="feature">
+
+<div class="feature-icon">
+🎨
+</div>
+
+<h3>
+Custom Designs
+</h3>
+
+<p>
+Have your own idea? We can create
+a design according to your requirements.
+</p>
+
+</div>
+
+
+<div class="feature">
+
+<div class="feature-icon">
+💬
+</div>
+
+<h3>
+Quick Support
+</h3>
+
+<p>
+Connect with us directly on WhatsApp
+for fast assistance.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= LIVE MAKER ================= -->
+
+<section class="maker" id="maker">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>
+CREATE YOUR INVITATION
+</span>
+
+<h2>
+Live Wedding Invitation Maker
+</h2>
+
+<p>
+Enter your details and watch your invitation
+update instantly.
+</p>
+
+</div>
+
+
+<div class="maker-layout">
+
+
+<div class="maker-form">
+
+<div class="form-title">
+Your Wedding Details
+</div>
+
+
+<div class="form-group">
+
+<label>
+Groom Name
+</label>
+
+<input
+id="groom"
+value="Rahul"
+oninput="updateInvitation()">
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Bride Name
+</label>
+
+<input
+id="bride"
+value="Priya"
+oninput="updateInvitation()">
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Wedding Date
+</label>
+
+<input
+id="weddingDate"
+type="date"
+onchange="updateInvitation()">
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Wedding Time
+</label>
+
+<input
+id="weddingTime"
+type="time"
+value="19:00"
+onchange="updateInvitation()">
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Venue
+</label>
+
+<input
+id="venue"
+value="Grand Wedding Palace"
+oninput="updateInvitation()">
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+City
+</label>
+
+<input
+id="city"
+value="Mathura, Uttar Pradesh"
+oninput="updateInvitation()">
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Invitation Message
+</label>
+
+<textarea
+id="message"
+oninput="updateInvitation()">Together with our families, we invite you to celebrate our beautiful beginning.</textarea>
+
+</div>
+
+
+<label class="upload">
+
+📸 Upload Couple Photo
+
+<input
+type="file"
+id="couplePhoto"
+accept="image/*"
+onchange="loadPhoto(event)">
+
+</label>
+
+
+<div style="height:12px"></div>
+
+
+<div class="music-row">
+
+<button
+id="musicBtn"
+onclick="toggleMusic()">
+🎵 Play Music
+</button>
+
+<button
+onclick="confetti()">
+🎉 Confetti
+</button>
+
+</div>
+
+
+<br>
+
+
+<button
+class="btn"
+style="width:100%;background:var(--maroon);color:#fff"
+onclick="orderCustomInvitation()">
+
+💬 Order This Invitation
+
+</button>
+
+
+</div>
+
+
+<div class="invitation-preview-wrap">
+
+<div class="invitation" id="invitation">
+
+<div class="mini">
+WEDDING INVITATION
+</div>
+
+<h3>
+Together With Their Families
+</h3>
+
+<div
+class="couple"
+id="previewGroom">
+Rahul
+</div>
+
+<div class="and">
+&
+</div>
+
+<div
+class="couple"
+id="previewBride">
+Priya
+</div>
+
+
+<img
+id="previewPhoto"
+class="invitation-photo"
+alt="Couple">
+
+
+<div class="preview-details">
+
+<div>
+📅
+<span id="previewDate">
+Your Wedding Date
+</span>
+</div>
+
+<div>
+⏰
+<span id="previewTime">
+7:00 PM
+</span>
+</div>
+
+<div>
+📍
+<span id="previewVenue">
+Grand Wedding Palace
+</span>
+</div>
+
+<div id="previewCity">
+Mathura, Uttar Pradesh
+</div>
+
+</div>
+
+
+<div
+class="preview-message"
+id="previewMessage">
+
+Together with our families, we invite you
+to celebrate our beautiful beginning.
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= CALCULATOR ================= -->
+
+<section
+class="calculator"
+id="calculator">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>
+PRINTED WEDDING CARDS
+</span>
+
+<h2>
+Price Calculator
+</h2>
+
+<p>
+Get an instant estimated price based on
+design and quantity.
+</p>
+
+</div>
+
+
+<div class="calc-box">
+
+<div class="calc-grid">
+
+
+<div class="calc-field">
+
+<label>
+Card Type
+</label>
+
+<select
+id="cardType"
+onchange="calculatePrice()">
+
+<option value="12">
+Standard Card
+</option>
+
+<option value="18">
+Premium Card
+</option>
+
+<option value="28">
+Luxury Card
+</option>
+
+</select>
+
+</div>
+
+
+<div class="calc-field">
+
+<label>
+Quantity
+</label>
+
+<select
+id="quantity"
+onchange="calculatePrice()">
+
+<option value="50">
+50 Cards
+</option>
+
+<option value="100">
+100 Cards
+</option>
+
+<option value="200">
+200 Cards
+</option>
+
+<option value="300">
+300 Cards
+</option>
+
+<option value="500">
+500 Cards
+</option>
+
+<option value="1000">
+1000 Cards
+</option>
+
+</select>
+
+</div>
+
+
+<div class="calc-field">
+
+<label>
+Printing Finish
+</label>
+
+<select
+id="finish"
+onchange="calculatePrice()">
+
+<option value="0">
+Normal Print
+</option>
+
+<option value="3">
+Glossy Finish
+</option>
+
+<option value="5">
+Gold Foil
+</option>
+
+<option value="8">
+Premium Foil + Emboss
+</option>
+
+</select>
+
+</div>
+
+
+<div class="calc-field">
+
+<label>
+Envelope
+</label>
+
+<select
+id="envelope"
+onchange="calculatePrice()">
+
+<option value="0">
+Standard Envelope
+</option>
+
+<option value="3">
+Premium Envelope
+</option>
+
+<option value="7">
+Designer Envelope
+</option>
+
+</select>
+
+</div>
+
+
+</div>
+
+
+<div class="total">
+
+<span>
+Estimated Total
+</span>
+
+<strong id="totalPrice">
+₹600
+</strong>
+
+</div>
+
+
+<div style="text-align:center;margin-top:18px">
+
+<button
+class="btn"
+style="background:var(--maroon);color:#fff"
+onclick="orderCalculated()">
+
+💬 Get Quote on WhatsApp
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= CUSTOM DESIGN ================= -->
+
+<section class="custom">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>
+PERSONALIZED SERVICE
+</span>
+
+<h2>
+Request A Custom Design
+</h2>
+
+<p>
+Have a reference design? Send it to us and
+our team can create a customized invitation.
+</p>
+
+</div>
+
+
+<div class="custom-box">
+
+<div class="custom-grid">
+
+
+<div>
+
+<label>
+Full Name
+</label>
+
+<input
+id="customName"
+placeholder="Your name">
+
+</div>
+
+
+<div>
+
+<label>
+Phone Number
+</label>
+
+<input
+id="customPhone"
+placeholder="Your phone number">
+
+</div>
+
+
+<div>
+
+<label>
+Card Type
+</label>
+
+<select id="customType">
+
+<option>
+Wedding Card
+</option>
+
+<option>
+Engagement Card
+</option>
+
+<option>
+Reception Card
+</option>
+
+<option>
+Birthday Invitation
+</option>
+
+<option>
+Anniversary Invitation
+</option>
+
+</select>
+
+</div>
+
+
+<div>
+
+<label>
+Quantity
+</label>
+
+<input
+id="customQty"
+type="number"
+placeholder="e.g. 200">
+
+</div>
+
+
+<div class="full">
+
+<label>
+Requirements
+</label>
+
+<textarea
+id="customRequirements"
+placeholder="Tell us about your design, colour, names, date, venue, etc.">
+</textarea>
+
+</div>
+
+
+<div class="full">
+
+<div class="file-box">
+
+📎 Upload Reference Design
+
+<br><br>
+
+<input
+type="file"
+id="customFile"
+accept="image/*,.pdf">
+
+</div>
+
+</div>
+
+
+</div>
+
+
+<div style="text-align:center;margin-top:20px">
+
+<button
+class="btn"
+style="background:var(--maroon);color:#fff"
+onclick="customOrder()">
+
+📤 Send Custom Request
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= REVIEWS ================= -->
+
+<section class="reviews">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>
+OUR CUSTOMERS
+</span>
+
+<h2>
+What Couples Say
+</h2>
+
+</div>
+
+
+<div class="review-grid">
+
+
+<div class="review">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+"Card quality was beautiful and the design
+looked exactly like we wanted. Highly recommended!"
+</p>
+
+<strong>
+Rahul & Priya
+</strong>
+
+</div>
+
+
+<div class="review">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+"Very helpful team and the wedding invitation
+was delivered beautifully."
+</p>
+
+<strong>
+Neha & Arjun
+</strong>
+
+</div>
+
+
+<div class="review">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+"The digital invitation looked premium and was
+very easy to share with everyone."
+</p>
+
+<strong>
+Shivam & Anjali
+</strong>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+
+<section class="cta">
+
+<h2>
+Let's Make Your Wedding Special
+</h2>
+
+<p>
+From the first invitation to the final celebration,
+Bharti Cards & Printers is here to make your
+special moments memorable.
+</p>
+
+<a
+id="ctaWhatsApp"
+href="#"
+class="btn btn-light"
+target="_blank">
+
+💬 Start Your Order
+
+</a>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section
+class="contact"
+id="contact">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>
+CONTACT US
+</span>
+
+<h2>
+Bharti Cards & Printers
+</h2>
+
+</div>
+
+
+<div class="contact-grid">
+
+
+<div class="contact-card">
+
+<div class="icon">
+📞
+</div>
+
+<h3>
+Call Us
+</h3>
+
+<p>
+For enquiries and orders
+</p>
+
+<a
+id="phoneLink"
+href="#">
++91 90849 65375
+</a>
+
+</div>
+
+
+<div class="contact-card">
+
+<div class="icon">
+💬
+</div>
+
+<h3>
+WhatsApp
+</h3>
+
+<p>
+Quick quotation & support
+</p>
+
+<a
+id="whatsappLink"
+href="#"
+target="_blank">
+Chat With Us
+</a>
+
+</div>
+
+
+<div class="contact-card">
+
+<div class="icon">
+📍
+</div>
+
+<h3>
+Visit Us
+</h3>
+
+<p id="addressText">
+Your Shop Address, India
+</p>
+
+<a
+id="mapsLink"
+href="#"
+target="_blank">
+
+Get Directions
+
+</a>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<div class="footer-inner">
+
+
+<div>
+
+<div class="footer-logo">
+Bharti Cards & Printers
+</div>
+
+<div class="footer-desc">
+Premium Wedding Cards • Digital Invitations • Custom Designs
+</div>
+
+</div>
+
+
+<div class="footer-links">
+
+<a href="#home">
+Home
+</a>
+
+<a href="#templates">
+Templates
+</a>
+
+<a href="#maker">
+Invitation Maker
+</a>
+
+<a href="#calculator">
+Pricing
+</a>
+
+<a
+id="instagramLink"
+href="#"
+target="_blank">
+
+Instagram
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="copyright">
+
+© 2026 Bharti Cards & Printers.
+All Rights Reserved.
+
+</div>
+
+</footer>
+
+
+<!-- ================= VIDEO PREVIEW MODAL ================= -->
+
+<div
+class="modal"
+id="previewModal">
+
+<div class="modal-box">
+
+<button
+class="close"
+onclick="closePreview()">
+✕
+</button>
+
+
+<div class="video-modal">
+
+
+<div class="modal-video">
+
+<video
+id="templateVideo"
+class="template-video"
+controls
+playsinline
+muted
+loop>
+</video>
+
+</div>
+
+
+<div class="video-modal-content">
+
+<span>
+BHARTI CARDS & PRINTERS
+</span>
+
+<h2 id="modalTitle">
+Royal Elegance
+</h2>
+
+
+<p>
+Watch the complete invitation video preview.
+This design can be customized with your names,
+photos, date, venue and wedding details.
+</p>
+
+
+<div class="video-info">
+
+<div>
+💍 Bride & Groom Names
+</div>
+
+<div>
+📅 Wedding Date & Time
+</div>
+
+<div>
+📍 Venue & Location
+</div>
+
+<div>
+📸 Couple Photos
+</div>
+
+<div>
+🎵 Background Music
+</div>
+
+<div>
+🎉 Animated Effects
+</div>
+
+</div>
+
+
+<button
+class="btn"
+style="background:var(--maroon);color:#fff"
+onclick="orderPreview()">
+
+💬 Order This Design
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- ================= FLOATING WHATSAPP ================= -->
+
+<a
+id="floatingWhatsApp"
+class="whatsapp"
+href="#"
+target="_blank">
+
+💬
+
+</a>
+
+
+<div
+class="toast"
+id="toast">
+</div>
+
+
+<script>
+
+/* =========================================================
+   BUSINESS CONFIG
+========================================================= */
+
+document.getElementById("phoneLink").href =
+"tel:+" + CONFIG.phone;
+
+document.getElementById("phoneLink").innerText =
+CONFIG.displayPhone;
+
+document.getElementById("whatsappLink").href =
+"https://wa.me/" + CONFIG.phone;
+
+document.getElementById("floatingWhatsApp").href =
+"https://wa.me/" + CONFIG.phone;
+
+document.getElementById("heroWhatsApp").href =
+"https://wa.me/" + CONFIG.phone;
+
+document.getElementById("ctaWhatsApp").href =
+"https://wa.me/" + CONFIG.phone;
+
+document.getElementById("instagramLink").href =
+CONFIG.instagram;
+
+document.getElementById("mapsLink").href =
+CONFIG.maps;
+
+document.getElementById("addressText").innerText =
+CONFIG.address;
+
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+
+function toggleMenu(){
+
+    document
+    .getElementById("navLinks")
+    .classList.toggle("show");
+
+}
+
+
+/* =========================================================
+   DARK MODE
+========================================================= */
+
+function toggleDark(){
+
+    document.body
+    .classList.toggle("dark");
+
+    showToast(
+        document.body.classList.contains("dark")
+        ? "Dark mode enabled 🌙"
+        : "Light mode enabled ☀️"
+    );
+
+}
+
+
+/* =========================================================
+   FILTER
+========================================================= */
+
+function filterCards(category,button){
+
+    document
+    .querySelectorAll(".category")
+    .forEach(x =>
+        x.classList.remove("active")
+    );
+
+    button.classList.add("active");
+
+
+    document
+    .querySelectorAll(".card")
+    .forEach(card => {
+
+        if(
+            category === "all" ||
+            card.dataset.category === category
+        ){
+
+            card.style.display = "block";
+
+        }else{
+
+            card.style.display = "none";
+
+        }
+
+    });
+
+}
+
+
+/* =========================================================
+   SEARCH
+========================================================= */
+
+function searchCards(){
+
+    const q =
+    document
+    .getElementById("searchInput")
+    .value
+    .toLowerCase();
+
+
+    document
+    .querySelectorAll(".card")
+    .forEach(card => {
+
+        const name =
+        card.dataset.name.toLowerCase();
+
+        card.style.display =
+        name.includes(q)
+        ? "block"
+        : "none";
+
+    });
+
+}
+
+
+/* =========================================================
+   FAVORITES
+========================================================= */
+
+function favorite(button){
+
+    button
+    .classList
+    .toggle("active");
+
+
+    if(
+        button.classList.contains("active")
+    ){
+
+        button.innerText = "♥";
+
+        showToast(
+            "Added to favourites ❤️"
+        );
+
+    }else{
+
+        button.innerText = "♡";
+
+        showToast(
+            "Removed from favourites"
+        );
+
+    }
+
+}
+
+
+/* =========================================================
+   VIDEO PREVIEW
+========================================================= */
+
+let selectedPreview = "";
+let selectedPreviewPrice = "";
+
+function openPreview(
+    title,
+    price,
+    video
+){
+
+    selectedPreview = title;
+
+    selectedPreviewPrice = price;
+
+
+    document
+    .getElementById("modalTitle")
+    .innerText = title;
+
+
+    const player =
+    document
+    .getElementById("templateVideo");
+
+
+    player.pause();
+
+    player.src = video;
+
+    player.load();
+
+
+    document
+    .getElementById("previewModal")
+    .classList.add("show");
+
+
+    setTimeout(() => {
+
+        player.play()
+        .catch(() => {
+
+            showToast(
+                "Tap play to start video ▶"
+            );
+
+        });
+
+    },300);
+
+}
+
+
+function closePreview(){
+
+    const player =
+    document
+    .getElementById("templateVideo");
+
+
+    player.pause();
+
+    player.currentTime = 0;
+
+    player.removeAttribute("src");
+
+    player.load();
+
+
+    document
+    .getElementById("previewModal")
+    .classList.remove("show");
+
+}
+
+
+function orderPreview(){
+
+    order(
+        selectedPreview,
+        selectedPreviewPrice
+    );
+
+}
+
+
+/* =========================================================
+   WHATSAPP
+========================================================= */
+
+function sendWhatsApp(message){
+
+    const url =
+    "https://wa.me/" +
+    CONFIG.phone +
+    "?text=" +
+    encodeURIComponent(message);
+
+
+    window.open(
+        url,
+        "_blank"
+    );
+
+}
+
+
+function order(
+    template,
+    price
+){
+
+    const message =
+`Hello Bharti Cards & Printers 👋
+
+I want to order a wedding invitation.
+
+Design: ${template}
+Price: ₹${price}
+
+Please share customization details and ordering process.`;
+
+
+    sendWhatsApp(message);
+
+    confetti();
+
+}
+
+
+/* =========================================================
+   LIVE INVITATION
+========================================================= */
+
+function updateInvitation(){
+
+    const groom =
+    document.getElementById("groom").value ||
+    "Groom Name";
+
+
+    const bride =
+    document.getElementById("bride").value ||
+    "Bride Name";
+
+
+    const venue =
+    document.getElementById("venue").value ||
+    "Wedding Venue";
+
+
+    const city =
+    document.getElementById("city").value ||
+    "Your City";
+
+
+    const message =
+    document.getElementById("message").value ||
+    "Together with our families, we invite you to celebrate our beautiful beginning.";
+
+
+    document
+    .getElementById("previewGroom")
+    .innerText = groom;
+
+
+    document
+    .getElementById("previewBride")
+    .innerText = bride;
+
+
+    document
+    .getElementById("previewVenue")
+    .innerText = venue;
+
+
+    document
+    .getElementById("previewCity")
+    .innerText = city;
+
+
+    document
+    .getElementById("previewMessage")
+    .innerText = message;
+
+
+    const date =
+    document
+    .getElementById("weddingDate")
+    .value;
+
+
+    if(date){
+
+        const d =
+        new Date(
+            date + "T00:00:00"
+        );
+
+
+        document
+        .getElementById("previewDate")
+        .innerText =
+        d.toLocaleDateString(
+            "en-IN",
+            {
+                day:"numeric",
+                month:"long",
+                year:"numeric"
+            }
+        );
+
+    }
+
+
+    const time =
+    document
+    .getElementById("weddingTime")
+    .value;
+
+
+    if(time){
+
+        let [h,m] =
+        time.split(":");
+
+
+        h = Number(h);
+
+
+        const suffix =
+        h >= 12
+        ? "PM"
+        : "AM";
+
+
+        h = h % 12 || 12;
+
+
+        document
+        .getElementById("previewTime")
+        .innerText =
+        `${h}:${m} ${suffix}`;
+
+    }
+
+}
+
+
+/* =========================================================
+   PHOTO
+========================================================= */
+
+function loadPhoto(event){
+
+    const file =
+    event.target.files[0];
+
+
+    if(!file)
+    return;
+
+
+    const reader =
+    new FileReader();
+
+
+    reader.onload =
+    function(e){
+
+        const img =
+        document
+        .getElementById("previewPhoto");
+
+
+        img.src =
+        e.target.result;
+
+
+        img.style.display =
+        "block";
+
+    };
+
+
+    reader.readAsDataURL(file);
+
+}
+
+
+/* =========================================================
+   CUSTOM INVITATION ORDER
+========================================================= */
+
+function orderCustomInvitation(){
+
+    const groom =
+    document.getElementById("groom").value;
+
+
+    const bride =
+    document.getElementById("bride").value;
+
+
+    const date =
+    document.getElementById("weddingDate").value;
+
+
+    const venue =
+    document.getElementById("venue").value;
+
+
+    const city =
+    document.getElementById("city").value;
+
+
+    const message =
+`Hello Bharti Cards & Printers 👋
+
+I want to create a customized digital wedding invitation.
+
+Groom: ${groom}
+Bride: ${bride}
+Wedding Date: ${date || "Not selected"}
+Venue: ${venue}
+City: ${city}
+
+Please share the price and customization options.`;
+
+
+    sendWhatsApp(message);
+
+    confetti();
+
+}
+
+
+/* =========================================================
+   MUSIC
+========================================================= */
+
+let audioCtx;
+
+let oscillator;
+
+let musicPlaying = false;
+
+
+function toggleMusic(){
+
+    const btn =
+    document
+    .getElementById("musicBtn");
+
+
+    if(!musicPlaying){
+
+        try{
+
+            audioCtx =
+            new (
+                window.AudioContext ||
+                window.webkitAudioContext
+            )();
+
+
+            oscillator =
+            audioCtx.createOscillator();
+
+
+            const gain =
+            audioCtx.createGain();
+
+
+            oscillator.frequency.value =
+            392;
+
+
+            gain.gain.value =
+            .035;
+
+
+            oscillator.connect(gain);
+
+            gain.connect(
+                audioCtx.destination
+            );
+
+
+            oscillator.start();
+
+
+            musicPlaying = true;
+
+
+            btn.innerText =
+            "⏸ Stop Music";
+
+
+            btn.classList.add(
+                "active"
+            );
+
+
+        }catch(e){
+
+            showToast(
+                "Music could not start"
+            );
+
+        }
+
+
+    }else{
+
+        if(oscillator){
+
+            oscillator.stop();
+
+        }
+
+
+        musicPlaying = false;
+
+
+        btn.innerText =
+        "🎵 Play Music";
+
+
+        btn.classList.remove(
+            "active"
+        );
+
+    }
+
+}
+
+
+/* =========================================================
+   PRICE CALCULATOR
+========================================================= */
+
+function calculatePrice(){
+
+    const base =
+    Number(
+        document
+        .getElementById("cardType")
+        .value
+    );
+
+
+    const quantity =
+    Number(
+        document
+        .getElementById("quantity")
+        .value
+    );
+
+
+    const finish =
+    Number(
+        document
+        .getElementById("finish")
+        .value
+    );
+
+
+    const envelope =
+    Number(
+        document
+        .getElementById("envelope")
+        .value
+    );
+
+
+    const total =
+    (base + finish + envelope)
+    * quantity;
+
+
+    document
+    .getElementById("totalPrice")
+    .innerText =
+    "₹" +
+    total.toLocaleString("en-IN");
+
+}
+
+
+calculatePrice();
+
+
+function orderCalculated(){
+
+    const type =
+    document
+    .getElementById("cardType")
+    .selectedOptions[0]
+    .text;
+
+
+    const quantity =
+    document
+    .getElementById("quantity")
+    .value;
+
+
+    const finish =
+    document
+    .getElementById("finish")
+    .selectedOptions[0]
+    .text;
+
+
+    const envelope =
+    document
+    .getElementById("envelope")
+    .selectedOptions[0]
+    .text;
+
+
+    const total =
+    document
+    .getElementById("totalPrice")
+    .innerText;
+
+
+    const message =
+`Hello Bharti Cards & Printers 👋
+
+I want a quotation for printed wedding cards.
+
+Card Type: ${type}
+Quantity: ${quantity}
+Finish: ${finish}
+Envelope: ${envelope}
+Estimated Total: ${total}
+
+Please confirm the final price.`;
+
+
+    sendWhatsApp(message);
+
+}
+
+
+/* =========================================================
+   CUSTOM ORDER
+========================================================= */
+
+function customOrder(){
+
+    const name =
+    document
+    .getElementById("customName")
+    .value;
+
+
+    const phone =
+    document
+    .getElementById("customPhone")
+    .value;
+
+
+    const type =
+    document
+    .getElementById("customType")
+    .value;
+
+
+    const qty =
+    document
+    .getElementById("customQty")
+    .value;
+
+
+    const requirements =
+    document
+    .getElementById("customRequirements")
+    .value;
+
+
+    if(!name || !phone){
+
+        showToast(
+            "Please enter your name and phone number"
+        );
+
+        return;
+
+    }
+
+
+    const file =
+    document
+    .getElementById("customFile")
+    .files[0];
+
+
+    const fileName =
+    file
+    ? file.name
+    : "No reference uploaded";
+
+
+    const message =
+`Hello Bharti Cards & Printers 👋
+
+I want a custom design quotation.
+
+Name: ${name}
+Phone: ${phone}
+Card Type: ${type}
+Quantity: ${qty || "Not specified"}
+
+Requirements:
+${requirements || "Not specified"}
+
+Reference File:
+${fileName}`;
+
+
+    sendWhatsApp(message);
+
+    confetti();
+
+}
+
+
+/* =========================================================
+   OFFER COUNTDOWN
+========================================================= */
+
+const offerEnd =
+new Date(
+    Date.now() +
+    3 * 24 * 60 * 60 * 1000 +
+    7 * 60 * 60 * 1000
+);
+
+
+function updateTimer(){
+
+    const now =
+    new Date();
+
+
+    let diff =
+    offerEnd - now;
+
+
+    if(diff < 0)
+    diff = 0;
+
+
+    const days =
+    Math.floor(
+        diff /
+        (1000 * 60 * 60 * 24)
+    );
+
+
+    const hours =
+    Math.floor(
+        (diff /
+        (1000 * 60 * 60)) % 24
+    );
+
+
+    const minutes =
+    Math.floor(
+        (diff /
+        (1000 * 60)) % 60
+    );
+
+
+    const seconds =
+    Math.floor(
+        (diff / 1000) % 60
+    );
+
+
+    document
+    .getElementById("days")
+    .innerText =
+    String(days)
+    .padStart(2,"0");
+
+
+    document
+    .getElementById("hours")
+    .innerText =
+    String(hours)
+    .padStart(2,"0");
+
+
+    document
+    .getElementById("minutes")
+    .innerText =
+    String(minutes)
+    .padStart(2,"0");
+
+
+    document
+    .getElementById("seconds")
+    .innerText =
+    String(seconds)
+    .padStart(2,"0");
+
+}
+
+
+setInterval(
+    updateTimer,
+    1000
+);
+
+updateTimer();
+
+
+/* =========================================================
+   CONFETTI
+========================================================= */
+
+function confetti(){
+
+    const symbols = [
+        "🎉",
+        "✨",
+        "💍",
+        "❤️",
+        "🌸",
+        "💫",
+        "🥂",
+        "💖"
+    ];
+
+
+    for(
+        let i=0;
+        i<90;
+        i++
+    ){
+
+        const el =
+        document.createElement("div");
+
+
+        el.className =
+        "confetti";
+
+
+        el.innerText =
+        symbols[
+            Math.floor(
+                Math.random() *
+                symbols.length
+            )
+        ];
+
+
+        el.style.left =
+        Math.random()*100 +
+        "vw";
+
+
+        el.style.fontSize =
+        (12 +
+        Math.random()*15) +
+        "px";
+
+
+        document
+        .body
+        .appendChild(el);
+
+
+        const animation =
+        el.animate(
+
+            [
+                {
+                    transform:
+                    "translateY(0) rotate(0)",
+                    opacity:1
+                },
+
+                {
+                    transform:
+                    `translateY(110vh)
+                    translateX(${Math.random()*350-175}px)
+                    rotate(${Math.random()*900}deg)`,
+                    opacity:0
+                }
+            ],
+
+            {
+                duration:
+                2500 +
+                Math.random()*2500,
+
+                easing:
+                "cubic-bezier(.2,.7,.3,1)"
+            }
+
+        );
+
+
+        animation.onfinish =
+        () => el.remove();
+
+    }
+
+}
+
+
+/* =========================================================
+   TOAST
+========================================================= */
+
+let toastTimeout;
+
+
+function showToast(message){
+
+    const toast =
+    document
+    .getElementById("toast");
+
+
+    toast.innerText =
+    message;
+
+
+    toast
+    .classList
+    .add("show");
+
+
+    clearTimeout(
+        toastTimeout
+    );
+
+
+    toastTimeout =
+    setTimeout(
+        () =>
+        toast
+        .classList
+        .remove("show"),
+
+        2500
+    );
+
+}
+
+
+/* =========================================================
+   MODAL CLICK / ESCAPE
+========================================================= */
+
+document
+.getElementById("previewModal")
+.addEventListener(
+    "click",
+    function(e){
+
+        if(e.target === this){
+
+            closePreview();
+
+        }
+
+    }
+);
+
+
+document.addEventListener(
+    "keydown",
+    function(e){
+
+        if(e.key === "Escape"){
+
+            closePreview();
+
+        }
+
+    }
+);
+
+
+/* =========================================================
+   DEFAULT WEDDING DATE
+========================================================= */
+
+const tomorrow =
+new Date();
+
+
+tomorrow.setDate(
+    tomorrow.getDate()+30
+);
+
+
+document
+.getElementById("weddingDate")
+.value =
+tomorrow
+.toISOString()
+.split("T")[0];
+
+
+updateInvitation();
+
+</script>
+
+</body>
+</html>
